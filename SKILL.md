@@ -1,3 +1,10 @@
+---
+title: LINE 行銷網頁
+description: 完整的 LINE 整合行銷網頁，包含前端展示和後端 API
+author: Diana
+version: 1.0.0
+---
+
 # LINE 行銷網頁技能包
 
 完整的 LINE 整合行銷網頁，包含前端展示和後端 API。
