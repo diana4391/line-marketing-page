@@ -1,5 +1,5 @@
 ---
-name: LINE Marketing Page
+name: line-marketing-page
 title: LINE 行銷網頁
 description: 完整的 LINE 整合行銷網頁，包含前端展示和後端 API
 author: Diana
