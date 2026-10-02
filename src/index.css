@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn-line {
+    @apply bg-line-green hover:bg-line-dark text-white font-semibold py-3 px-6 rounded-full transition-all duration-200 inline-flex items-center gap-2 shadow-md hover:shadow-lg active:scale-95;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden;
+  }
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-gray-800 text-center mb-4;
+  }
+  .section-subtitle {
+    @apply text-lg text-gray-500 text-center mb-12 max-w-2xl mx-auto;
+  }
+}
